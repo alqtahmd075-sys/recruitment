@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>وظيفتك — منصة توظيف إلكترونية</title>
+<meta name="description" content="منصة وظيفتك: ابحث عن وظيفة تناسب خبرتك، قدّم في دقيقة واحدة، وتابع حالة طلبك خطوة بخطوة مع شركات موثوقة في مصر.">
+<meta name="theme-color" content="#4338CA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234338CA'/%3E%3Cpath d='M22 24v-4a6 6 0 016-6h8a6 6 0 016 6v4h8a4 4 0 014 4v20a4 4 0 01-4 4H14a4 4 0 01-4-4V28a4 4 0 014-4h8zm6-4v4h8v-4h-8z' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#view">تخطي إلى المحتوى</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>💼 وظائف جديدة كل أسبوع — التقديم مجاني بالكامل للمتقدمين</span>
+    <div class="tb-right">
+      <span>🏢 8 شركات مسجلة</span>
+      <span>📞 <b dir="ltr">01202022003</b></span>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#/">
+      <span class="mark">💼</span>
+      <span>وظيفتك<small>WAZIFTAK RECRUITMENT</small></span>
+    </a>
+    <nav class="nav-links" aria-label="التنقل الرئيسي">
+      <a href="#/" data-nav="home">الرئيسية</a>
+      <a href="#/jobs" data-nav="jobs">الوظائف</a>
+      <a href="#/myapps" data-nav="myapps">طلباتي</a>
+      <a href="#/admin" data-nav="admin">لوحة الشركة</a>
+    </nav>
+    <div class="nav-actions">
+      <form class="search-pill" id="navSearch">
+        <span>🔍</span>
+        <input id="navQ" type="search" placeholder="ابحث عن وظيفة…" aria-label="ابحث عن وظيفة">
+      </form>
+      <a class="cart-btn" href="#/jobs" aria-label="كل الوظائف">تصفح الوظائف ←</a>
+    </div>
+  </div>
+</header>
+
+<main id="view"></main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="#/"><span class="mark">💼</span><span>وظيفتك<small>WAZIFTAK RECRUITMENT</small></span></a>
+        <p>منصة توظيف إلكترونية تربط الباحثين عن عمل بالشركات، بتجربة تقديم بسيطة ومتابعة واضحة لكل طلب.</p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#/jobs">كل الوظائف</a></li>
+          <li><a href="#/jobs?type=remote">وظائف عن بُعد</a></li>
+          <li><a href="#/jobs?type=intern">تدريب</a></li>
+          <li><a href="#/myapps">طلباتي</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تخصصات</h4>
+        <ul>
+          <li><a href="#/jobs?cat=تقنية">تقنية المعلومات</a></li>
+          <li><a href="#/jobs?cat=تصميم">تصميم</a></li>
+          <li><a href="#/jobs?cat=بيانات">بيانات</a></li>
+          <li><a href="#/jobs?cat=تسويق">تسويق</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>للشركات</h4>
+        <ul>
+          <li><a href="#/admin">لوحة متابعة المتقدمين</a></li>
+          <li><a href="#/jobs">تصفح الوظائف</a></li>
+          <li>📞 <span dir="ltr">01202022003</span></li>
+          <li>✉️ <span dir="ltr">alqtahmd070@gmail.com</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> منصة وظيفتك — كل الحقوق محفوظة.</span>
+      <span>الموقع للعرض التجريبي: الوظائف والشركات بيانات توضيحية.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
